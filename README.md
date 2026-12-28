@@ -4,8 +4,7 @@ Progress notes for a private, unofficial port of [BRUTALISTICK VR](https://store
 
 **Status: playable, work in progress. Fights are not smooth yet.** Last update: 27 December 2026.
 
-**There is no download.** The port contains the game's maps, models, sounds and code, and those belong to its developer, Kubunautilus. This repository only describes the work.
-The project has no connection to the developer. If you like the game, buy it on Steam.
+*
 
 ## The port
 | | |
