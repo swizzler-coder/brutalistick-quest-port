@@ -34,7 +34,7 @@ The project has no connection to the developer. If you like the game, buy it on 
 | Collision shapes of broken pieces, up to 6 ms in one frame | Made on the other processor cores | about 0.01 ms per piece left on the main core |
 | Pieces were copied while something broke, about 1.5 ms each | A stock is filled in quiet frames | more than 9 of 10 pieces come from the stock |
 | Blood redrew a position map for every moving body part | The movement is calculated instead | about 78 drawing passes per frame down to about 21 (calculated) |
-| Hundreds of tiny bits of broken bodies, each with a shadow | No shadow for tiny bits, far ones are skipped | being measured |
+| Hundreds of tiny bits of broken bodies, each with a shadow | No shadow for tiny bits, far ones are skipped | shadows cast by body bits from 1,101 down to 52 (one run each) |
 
 The numbers come from a stress test in the Unity editor on a PC. How much it helps on the headset still has to be seen.
 
